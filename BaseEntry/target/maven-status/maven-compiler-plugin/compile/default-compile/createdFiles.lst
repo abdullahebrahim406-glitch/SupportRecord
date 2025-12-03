@@ -1,0 +1,8 @@
+com\mycompany\baseentry\Donor.class
+com\mycompany\baseentry\UI.class
+com\mycompany\baseentry\Validator.class
+com\mycompany\baseentry\DonationManager.class
+com\mycompany\baseentry\Main.class
+com\mycompany\baseentry\BaseEntity.class
+com\mycompany\baseentry\Donation.class
+com\mycompany\baseentry\Fund.class
